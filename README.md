@@ -1,5 +1,5 @@
 # Personal website
-Please go to this url for the website : https://pratyusha-jaitly.github.io/personal-website_1/interests.html
+Please go to this url for the website : https://pratyusha-jaitly.github.io/personal-website_1
 
 # design document 
 for the design document please click here : https://drive.google.com/file/d/1i_OE2nd7JA2s_S3NlbG17e0y_jtJ0wgP/view?usp=share_link
