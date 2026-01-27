@@ -1,0 +1,165 @@
+.h1 {
+  font-family: var(--serif);
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 1.12;
+  margin: 0 0 14px;
+}
+
+.lede {
+  font-family: var(--serif);
+  font-size: 21px;
+  color: var(--muted);
+  max-width: 62ch;
+  margin: 0 0 18px;
+}
+
+.block {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+
+.list {
+  margin: 18px 0 0;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.kv {
+  margin: 16px 0 0;
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+}
+
+.kv li {
+  display: flex;
+  gap: 10px;
+}
+
+.kv strong {
+  color: var(--fg);
+  font-weight: 600;
+  min-width: 120px;
+}
+
+.btn {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--fg);
+  padding: 9px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn:focus-visible,
+.rail__btn:focus-visible,
+a:focus-visible {
+  outline: 2px solid color-mix(in oklab, var(--fg) 45%, transparent);
+  outline-offset: 3px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+}
+
+@media (max-width: 860px) {
+  .h1 {
+    font-size: 38px;
+  }
+
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+.muted {
+  color: var(--muted-2);
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.pill {
+  font-size: 13px;
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.pill[aria-pressed="true"] {
+  background: var(--card);
+  color: var(--fg);
+}
+
+.photo {
+  border-radius: calc(var(--radius) + 6px);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.photo__caption {
+  padding: 10px 12px;
+  border-top: 1px solid var(--border);
+  color: var(--muted-2);
+  font-size: 13px;
+}
+
+.footer {
+  margin-top: 46px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  color: var(--muted-2);
+  font-size: 14px;
+}
+
+.fx-none {
+  filter: none;
+}
+
+.fx-grayscale {
+  filter: grayscale(1);
+}
+
+.fx-sepia {
+  filter: sepia(1);
+}
+
+.fx-contrast {
+  filter: contrast(1.35);
+}
+
+.fx-blur {
+  filter: blur(2px);
+}
+
+.fx-hue {
+  filter: hue-rotate(50deg) saturate(1.2);
+}
