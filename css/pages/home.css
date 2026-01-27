@@ -1,0 +1,22 @@
+.hero {
+  padding-top: 8px;
+}
+
+.hero__meta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 14px;
+}
+
+.hero__meta a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.smallnote {
+  margin-top: 12px;
+  color: var(--muted-2);
+  font-size: 14px;
+}
