@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Pratyusha Jaitly" />
+    <meta name="description" content="Interests page." />
+    <link rel="icon" href="./assets/images/favicon.svg" />
+
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/pages/home.css" />
+    <link rel="stylesheet" href="./css/pages/interests.css" />
+
+    <title>Interests</title>
+
+    <script>
+      (function () {
+        try {
+          const saved = localStorage.getItem("theme");
+          if (saved === "light" || saved === "dark") {
+            document.documentElement.dataset.theme = saved;
+          }
+        } catch (e) {
+          // ignore
+        }
+      })();
+    </script>
+  </head>
+
+  <body>
+    <div class="shell">
+      <aside class="rail" aria-label="Quick navigation">
+        <a class="rail__btn" href="./index.html" aria-label="Home">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 3l9 8h-3v10h-5v-6H11v6H6V11H3l9-8z" />
+          </svg>
+        </a>
+        <a class="rail__btn" href="./about.html" aria-label="About">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M12 12a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm0 2c-4.42 0-8 2-8 4.5V21h16v-2.5C20 16 16.42 14 12 14z"
+            />
+          </svg>
+        </a>
+        <a class="rail__btn" href="./projects.html" aria-label="Projects">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M10 4h4l1 2h5a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5l1-2zm10 6H4v9h16v-9z"
+            />
+          </svg>
+        </a>
+        <div class="rail__spacer" aria-hidden="true"></div>
+        <button class="rail__btn" id="railTheme" type="button" aria-label="Toggle theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M21 14.5A8.5 8.5 0 0 1 9.5 3a7 7 0 1 0 11.5 11.5z" />
+          </svg>
+        </button>
+      </aside>
+
+      <div>
+        <header class="topbar">
+          <div class="topbar__inner">
+            <a class="brand" href="./index.html">Pratyusha Jaitly</a>
+
+            <div class="navlinks" aria-label="Primary">
+              <a href="./index.html">Home</a>
+              <a href="./about.html">About</a>
+              <a href="./projects.html">Projects</a>
+              <a href="./interests.html" aria-current="page">Interests</a>
+            </div>
+
+            <button class="btn" id="themeToggle" type="button">Light / Dark</button>
+          </div>
+        </header>
+
+        <main class="container">
+          <section class="hero">
+            <h1 class="h1">Interests</h1>
+            <p class="lede">A quick snapshot of what I read, watch, and play.</p>
+          </section>
+
+          <section class="block">
+            <div class="interest-grid" id="interestGrid">
+              <!-- HCI -->
+              <article class="icard">
+                <img
+                  class="icard__img"
+                  src="assets/images/interests/hci.png"
+                  alt="Abstract illustration representing human computer interaction"
+                />
+
+                <div class="icard__body">
+                  <h2 class="icard__title">HCI</h2>
+
+                  <button
+                    class="icard__toggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="more-hci"
+                    data-toggle
+                  >
+                    More
+                  </button>
+
+                  <div class="icard__more" id="more-hci" aria-hidden="true">
+                    <p class="icard__line">Research themes I keep returning to.</p>
+
+                    <ul class="icard__list" aria-label="HCI themes">
+                      <li>Community and belonging online</li>
+                      <li>Identity and self expression</li>
+                      <li>Care, joy, and safety in platforms</li>
+                    </ul>
+
+                    <p class="icard__one">
+                      I study how platforms become places people can actually live in, not just use.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Anime -->
+              <article class="icard">
+                <img class="icard__img" src="assets/images/interests/anime.png" alt="Anime themed collage image" />
+
+                <div class="icard__body">
+                  <h2 class="icard__title">Anime</h2>
+
+                  <button
+                    class="icard__toggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="more-anime"
+                    data-toggle
+                  >
+                    More
+                  </button>
+
+                  <div class="icard__more" id="more-anime" aria-hidden="true">
+                    <p class="icard__line">Watched.</p>
+
+                    <ul class="icard__list" aria-label="Anime watched">
+                      <li>Perfect Blue</li>
+                      <li>Jujutsu Kaisen</li>
+                      <li>Atelier No Witch</li>
+                    </ul>
+
+                    <p class="icard__one">I like stories that take style seriously and still land emotionally.</p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Books -->
+              <article class="icard">
+                <img class="icard__img" src="assets/images/interests/books.png" alt="A stack of books on a table" />
+
+                <div class="icard__body">
+                  <h2 class="icard__title">Books</h2>
+
+                  <button
+                    class="icard__toggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="more-books"
+                    data-toggle
+                  >
+                    More
+                  </button>
+
+                  <div class="icard__more" id="more-books" aria-hidden="true">
+                    <p class="icard__line">Read.</p>
+
+                    <ul class="icard__list" aria-label="Books read">
+                      <li>Circe</li>
+                      <li>Dune</li>
+                      <li>A Thousand Splendid Suns</li>
+                    </ul>
+
+                    <p class="icard__one">
+                      My shelf swings between myth, sci fi worldbuilding, and human scale realism.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Movies -->
+              <article class="icard">
+                <img class="icard__img" src="assets/images/interests/movies.png" alt="A dim movie theater screen" />
+
+                <div class="icard__body">
+                  <h2 class="icard__title">Movies</h2>
+
+                  <button
+                    class="icard__toggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="more-movies"
+                    data-toggle
+                  >
+                    More
+                  </button>
+
+                  <div class="icard__more" id="more-movies" aria-hidden="true">
+                    <p class="icard__line">Watched.</p>
+
+                    <ul class="icard__list" aria-label="Movies watched">
+                      <li>The Witch</li>
+                      <li>Sentimental Value</li>
+                      <li>Marty Supreme</li>
+                    </ul>
+
+                    <p class="icard__one">
+                      I enjoy films that build atmosphere first, then let meaning arrive quietly.
+                    </p>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Games -->
+              <article class="icard">
+                <img class="icard__img" src="assets/images/interests/games.png" alt="A game controller on a desk" />
+
+                <div class="icard__body">
+                  <h2 class="icard__title">Games</h2>
+
+                  <button
+                    class="icard__toggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="more-games"
+                    data-toggle
+                  >
+                    More
+                  </button>
+
+                  <div class="icard__more" id="more-games" aria-hidden="true">
+                    <p class="icard__line">Played.</p>
+
+                    <ul class="icard__list" aria-label="Games played">
+                      <li>Elden Ring</li>
+                      <li>Horizon Zero Dawn</li>
+                      <li>Skyrim</li>
+                    </ul>
+
+                    <p class="icard__one">
+                      Exploration plus lore is my favorite loop, especially when the world feels earned.
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <footer class="footer">
+            <p>Want to talk? <a href="mailto:prat.yusha.the.cool@gmail.com">Email me</a>.</p>
+          </footer>
+        </main>
+      </div>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+    <script type="module" src="./js/pages/interests.js"></script>
+
+    <script>
+      (function () {
+        if (location.protocol === "file:") {
+          const msg =
+            "ES6 modules do not run reliably from file://. Start a local server (python -m http.server) then open http://localhost:8000.";
+          const bar = document.createElement("div");
+          bar.textContent = msg;
+          bar.style.position = "sticky";
+          bar.style.top = "0";
+          bar.style.zIndex = "9999";
+          bar.style.padding = "10px 14px";
+          bar.style.fontFamily = "system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif";
+          bar.style.fontSize = "13px";
+          bar.style.background = "rgba(255, 210, 0, 0.12)";
+          bar.style.borderBottom = "1px solid rgba(255, 210, 0, 0.35)";
+          bar.style.color = "inherit";
+          document.body.prepend(bar);
+        }
+      })();
+    </script>
+  </body>
+</html>
