@@ -1,0 +1,96 @@
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 16px;
+    margin-top: 18px;
+  }
+  
+  .icard {
+    grid-column: span 6;
+    border: 1px solid var(--border);
+    background: var(--card);
+    border-radius: calc(var(--radius) + 6px);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  
+  @media (max-width: 860px) {
+    .icard {
+      grid-column: span 12;
+    }
+  }
+  
+  .icard__img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-bottom: 1px solid var(--border);
+  }
+  
+  .icard__body {
+    padding: 14px 16px 16px;
+  }
+  
+  .icard__title {
+    font-family: var(--serif);
+    font-weight: 550;
+    font-size: 22px;
+    margin: 0 0 6px;
+  }
+  
+  .icard__line {
+    margin: 0 0 12px;
+    color: var(--muted);
+  }
+  
+  .icard__list {
+    margin: 0 0 14px;
+    padding-left: 18px;
+    color: var(--muted);
+  }
+  
+  .icard__toggle {
+    margin-top: 10px;
+    width: fit-content;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--fg);
+    padding: 8px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  
+  .icard__toggle:hover {
+    background: color-mix(in oklab, var(--card) 80%, transparent);
+  }
+  
+  .icard__more {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    color: var(--muted-2);
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: max-height 220ms ease, opacity 220ms ease, transform 220ms ease;
+  }
+
+  .icard__one {
+    margin: 10px 0 0;
+    color: var(--muted-2);
+  }
+  
+  .icard.is-open .icard__more {
+    max-height: 120px;
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .icard__more {
+      transition: none;
+    }
+  }
+  
